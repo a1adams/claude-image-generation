@@ -1,7 +1,7 @@
 {
   "keyword": "claude image generation",
   "title": "Claude Image Generation via MCP: 8 Connectors Compared by App and Plan",
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-07",
   "capabilityChecks": [
     {
       "key": "runsASavedWorkflowInOneRequest",
@@ -118,11 +118,11 @@
         "generatesOnAFreeVendorAccount": false
       },
       "live": {
-        "stars": 273,
-        "lastPush": "2026-11-23T00:46:46Z",
+        "stars": 281,
+        "lastPush": "2026-12-06T21:11:48Z",
         "latestRelease": null,
         "latestReleaseDate": null,
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-07"
       }
     },
     {
@@ -199,11 +199,11 @@
         "generatesOnAFreeVendorAccount": false
       },
       "live": {
-        "stars": 2245,
-        "lastPush": "2026-11-30T16:57:40Z",
+        "stars": 2486,
+        "lastPush": "2026-12-03T14:28:26Z",
         "latestRelease": null,
         "latestReleaseDate": null,
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-07"
       }
     },
     {
